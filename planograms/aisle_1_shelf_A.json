@@ -1,0 +1,8 @@
+{
+  "shelf_id": "A1-SA",
+  "expected_layout": [
+    {"slot": 1, "product_name": "Coke_500ml", "class_id": 0, "x_range": [0.0, 0.33]},
+    {"slot": 2, "product_name": "Pepsi_500ml", "class_id": 1, "x_range": [0.34, 0.66]},
+    {"slot": 3, "product_name": "Sprite_500ml", "class_id": 2, "x_range": [0.67, 1.0]}
+  ]
+}
